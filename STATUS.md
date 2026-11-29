@@ -101,6 +101,12 @@ Library selection, collection membership, document and format scopes, provisiona
 - Secure-delete verification covered SQLite, FTS5, foreign keys, vector and chat cascades, and WAL truncation on a synthetic fixture. The deletion policy and residual filesystem limits are documented in [SECURITY.md](SECURITY.md).
 - `swift test --package-path LocalMindCore` passed 27 tests. The shared Xcode scheme passed its UI smoke test. The locally signed Release build passed strict signature verification, enables hardened runtime, and carries only App Sandbox, read-only user-selected file access, and app-scoped bookmarks. The [release checklist](docs/RELEASE.md) includes the commands, pinned licenses and remaining distribution work. No Developer ID signing identities were available. A full VoiceOver pass, minimum-OS and removable-drive checks, and OS-service network capture remain open.
 
+### Portfolio media · 2026-11-29
+
+- Created wide and mobile hero images, a silent 16.4-second walkthrough, and case-study graphics in [docs/portfolio](docs/portfolio/README.md). The media uses fictional North Harbour documents captured in an isolated copy of the sandboxed Debug app.
+- In the capture session, exact search opened the calibration record on page 2. With Ask scoped to the report, the on-device model returned 12.4 degrees Celsius, and citation S1 opened the highlighted passage. The walkthrough was edited from those captures.
+- Checked the WebP files with `webpinfo -summary`, inspected the MP4 with `ffprobe`, decoded the full video with `ffmpeg -v error -xerror`, and reviewed the images and video scenes. App code was outside this media task.
+
 ## Decision log (append actual findings)
 | Date | Decision/finding | Evidence | Follow-up |
 |---|---|---|---|
