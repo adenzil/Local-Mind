@@ -119,7 +119,7 @@ struct RootView: View {
             Button("Stop Watching", role: .destructive) { model.remove(folder) }
             Button("Cancel", role: .cancel) {}
         } message: { _ in
-            Text("Removes its references, search index, and related chats from LocalMind. Original files stay in the folder.")
+            Text("Removes its references, search index, and related chats from Local Mind. Original files stay in the folder.")
         }
     }
 
@@ -391,7 +391,7 @@ private struct WatchFolderReview: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
             Label(selection.url.lastPathComponent, systemImage: "folder").font(.headline)
-            Text("LocalMind reads supported files while the app is open. It keeps an index and a local preview for the current version.")
+            Text("Local Mind reads supported files while the app is open. It keeps an index and a local preview for the current version.")
             Toggle("Include subfolders", isOn: $recursive)
             if let count { Text("\(count) supported files") }
             else if failed { Text("Could not read this folder. Choose it again to restore access.") }

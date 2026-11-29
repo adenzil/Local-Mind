@@ -1,6 +1,6 @@
 # Project status
 
-LocalMind has a native macOS app shell and a local Swift package. The M0 app includes workspace navigation, a source inspector, and Apple Intelligence readiness settings.
+Local Mind has a native macOS app shell and a local Swift package. The M0 app includes workspace navigation, a source inspector, and Apple Intelligence readiness settings.
 
 | Milestone | Status | Evidence |
 |---|---|---|

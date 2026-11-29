@@ -5,8 +5,8 @@
 ```sh
 xcodebuild -project LocalMind.xcodeproj -scheme LocalMind -configuration Release \
   -destination 'platform=macOS,arch=arm64' -derivedDataPath .build/xcode build
-codesign --verify --strict .build/xcode/Build/Products/Release/LocalMind.app
-codesign -d --entitlements - --xml .build/xcode/Build/Products/Release/LocalMind.app
+codesign --verify --strict ".build/xcode/Build/Products/Release/Local Mind.app"
+codesign -d --entitlements - --xml ".build/xcode/Build/Products/Release/Local Mind.app"
 ```
 
 The expected Release entitlements are App Sandbox, read-only access to user-selected files, and app-scoped bookmarks. Inspect the regular production build. Xcode injects additional permissions into its UI-test build. Confirm the release has hardened runtime enabled and review the entitlements again after any signing change.

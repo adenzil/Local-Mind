@@ -25,7 +25,7 @@ struct LocalSettingsView: View {
                         Text(workspace.semanticReady ? "Ready" : "Keyword search available")
                     }
                 }
-                Text("Choose the local model folder listed in the project’s setup guide. LocalMind verifies and copies about 488 MB of files.")
+                Text("Choose the local model folder listed in the project’s setup guide. Local Mind verifies and copies about 488 MB of files.")
                     .foregroundStyle(.secondary)
                 if let notice = workspace.semanticNotice { Text(notice).foregroundStyle(.secondary) }
                 HStack {
@@ -41,7 +41,7 @@ struct LocalSettingsView: View {
                 }
             }
             Section("Storage") {
-                LabeledContent("LocalMind storage") {
+                LabeledContent("Local Mind storage") {
                     if let bytes = workspace.storageBytes {
                         Text(ByteCountFormatter.string(fromByteCount: bytes, countStyle: .file))
                     } else {
@@ -53,11 +53,11 @@ struct LocalSettingsView: View {
                     .confirmationDialog("Clear all saved chats?", isPresented: $confirmingHistory) {
                         Button("Clear History", role: .destructive, action: workspace.clearHistory)
                     } message: {
-                        Text("This deletes saved questions, answers and citations from LocalMind.")
+                        Text("This deletes saved questions, answers and citations from Local Mind.")
                     }
                 Button("Clear Library…") { confirmingLibrary = true }
                     .disabled(!workspace.isReady || workspace.clearingData)
-                    .confirmationDialog("Clear the LocalMind library?", isPresented: $confirmingLibrary) {
+                    .confirmationDialog("Clear the Local Mind library?", isPresented: $confirmingLibrary) {
                         Button("Clear Library", role: .destructive, action: workspace.clearLibrary)
                     } message: {
                         Text("This deletes managed copies, indexes, watched folder settings and saved chats. Referenced originals stay on disk.")
@@ -66,7 +66,7 @@ struct LocalSettingsView: View {
                 if let notice = workspace.notice { Text(notice).foregroundStyle(.secondary) }
             }
             Section("Privacy") {
-                Text("LocalMind runs on this Mac without an account or analytics.")
+                Text("Local Mind runs on this Mac without an account or analytics.")
             }
         }
         .formStyle(.grouped)
@@ -75,13 +75,13 @@ struct LocalSettingsView: View {
         .fileImporter(isPresented: $pickingModel, allowedContentTypes: [.folder]) { result in
             switch result {
             case .success(let directory): workspace.installSemanticModel(from: directory)
-            case .failure: workspace.semanticNotice = "LocalMind could not access the selected folder."
+            case .failure: workspace.semanticNotice = "Local Mind could not access the selected folder."
             }
         }
         .confirmationDialog("Remove the installed E5 model?", isPresented: $confirmingRemoval) {
             Button("Remove Model", role: .destructive, action: workspace.removeSemanticModel)
         } message: {
-            Text("This removes the model files from LocalMind’s storage. Keyword search stays available.")
+            Text("This removes the model files from Local Mind’s storage. Keyword search stays available.")
         }
     }
 

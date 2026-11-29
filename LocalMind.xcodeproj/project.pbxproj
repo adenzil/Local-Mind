@@ -15,6 +15,7 @@
 		100000000000000000000009 /* WorkspaceModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000009 /* WorkspaceModel.swift */; };
 		10000000000000000000000A /* WorkspaceViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000A /* WorkspaceViews.swift */; };
 		10000000000000000000000B /* LocalMindMLX in Frameworks */ = {isa = PBXBuildFile; productRef = A00000000000000000000004 /* LocalMindMLX */; };
+		10000000000000000000000C /* LocalMind.icns in Resources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000B /* LocalMind.icns */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -33,11 +34,12 @@
 		200000000000000000000003 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
 		200000000000000000000004 /* LocalSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalSettingsView.swift; sourceTree = "<group>"; };
 		200000000000000000000005 /* LocalMind.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LocalMind.entitlements; sourceTree = "<group>"; };
-		200000000000000000000006 /* LocalMind.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LocalMind.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		200000000000000000000006 /* LocalMind.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Local Mind.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		200000000000000000000007 /* WorkspaceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkspaceTests.swift; sourceTree = "<group>"; };
 		200000000000000000000008 /* LocalMindUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LocalMindUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		200000000000000000000009 /* WorkspaceModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkspaceModel.swift; sourceTree = "<group>"; };
 		20000000000000000000000A /* WorkspaceViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkspaceViews.swift; sourceTree = "<group>"; };
+		20000000000000000000000B /* LocalMind.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = LocalMind.icns; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -75,6 +77,7 @@
 				200000000000000000000009 /* WorkspaceModel.swift */,
 				20000000000000000000000A /* WorkspaceViews.swift */,
 				200000000000000000000005 /* LocalMind.entitlements */,
+				20000000000000000000000B /* LocalMind.icns */,
 			);
 			path = App;
 			sourceTree = "<group>";
@@ -163,7 +166,7 @@
 		300000000000000000000003 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
-			files = ();
+			files = (10000000000000000000000C /* LocalMind.icns in Resources */,);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		300000000000000000000006 /* Resources */ = {
@@ -243,9 +246,13 @@
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Local Mind";
+				INFOPLIST_KEY_CFBundleName = "Local Mind";
+				INFOPLIST_KEY_CFBundleIconFile = LocalMind.icns;
 				MARKETING_VERSION = 0.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = local.localmind.app;
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_NAME = "Local Mind";
 			};
 			name = Debug;
 		};
@@ -262,9 +269,13 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Local Mind";
+				INFOPLIST_KEY_CFBundleName = "Local Mind";
+				INFOPLIST_KEY_CFBundleIconFile = LocalMind.icns;
 				MARKETING_VERSION = 0.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = local.localmind.app;
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_NAME = "Local Mind";
 			};
 			name = Release;
 		};

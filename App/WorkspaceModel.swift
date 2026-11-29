@@ -358,7 +358,7 @@ final class WorkspaceModel {
                 semanticFilesPresent = false
                 semanticNotice = nil
             } catch {
-                semanticNotice = "LocalMind could not remove the model folder. Try again."
+                semanticNotice = "Local Mind could not remove the model folder. Try again."
             }
         }
     }
@@ -585,7 +585,7 @@ final class WorkspaceModel {
     }
 
     private static func message(_ error: any Error) -> String {
-        (error as? LibraryError)?.errorDescription ?? "LocalMind could not complete the operation. Try again."
+        (error as? LibraryError)?.errorDescription ?? "Local Mind could not complete the operation. Try again."
     }
 }
 

@@ -110,7 +110,7 @@ struct LibraryWorkspace: View {
                 .onChange(of: model.libraryCollection) { selection = [] }
                 .onChange(of: model.libraryFolder) { selection = [] }
             }
-            .alert("Remove from LocalMind?", isPresented: Binding(get: { removing != nil }, set: { if !$0 { removing = nil } }),
+            .alert("Remove from Local Mind?", isPresented: Binding(get: { removing != nil }, set: { if !$0 { removing = nil } }),
                    presenting: removing) { entry in
                 Button("Remove", role: .destructive) { model.remove(entry) }
                 Button("Cancel", role: .cancel) {}

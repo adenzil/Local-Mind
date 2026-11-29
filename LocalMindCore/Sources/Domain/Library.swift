@@ -111,7 +111,7 @@ public enum LibraryError: String, LocalizedError, Sendable {
         case .invalidDOCX: "This Word document could not be read safely. Export a fresh DOCX or a PDF and try again."
         case .invalidImage: "This image could not be opened. Try exporting a fresh image."
         case .extractionLimit: "This document exceeds the extraction limits. Split it into smaller files and try again."
-        case .authorization: "LocalMind could not read this location. Choose it again to restore access."
+        case .authorization: "Local Mind could not read this location. Choose it again to restore access."
         case .invalidCollection: "Enter a unique collection name of up to 100 characters."
         }
     }

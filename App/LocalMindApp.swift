@@ -13,7 +13,7 @@ struct LocalMindApp: App {
     }
 
     var body: some Scene {
-        Window("LocalMind", id: "workspace") {
+        Window("Local Mind", id: "workspace") {
             RootView(section: $section, model: model)
                 .frame(minWidth: 780, minHeight: 560)
         }

@@ -1,6 +1,6 @@
-# LocalMind
+# Local Mind
 
-LocalMind is a native macOS knowledge library. It can import copies, reference originals, or watch a folder for supported local documents. Keyword search works immediately. In Ask, enter a word or identifier to look it up, or ask a full question for an on-device answer with validated citations when Apple Intelligence is available. Semantic and hybrid search use an optional local E5 model.
+Local Mind is a native macOS knowledge library. It can import copies, reference originals, or watch a folder for supported local documents. Keyword search works immediately. In Ask, enter a word or identifier to look it up, or ask a full question for an on-device answer with validated citations when Apple Intelligence is available. Semantic and hybrid search use an optional local E5 model.
 
 Use collections to group documents and scope searches. Settings shows storage usage and provides separate controls to clear chat history or the library.
 
@@ -52,6 +52,6 @@ The Xcode test launches the app in a logged-in macOS desktop session. The test u
 
 Download about 488 MB of public model files from the pinned [multilingual-e5-small revision](https://huggingface.co/intfloat/multilingual-e5-small/tree/0a68dcd3dad5b4962a78daa930087728292b241d). Keep `config.json`, `tokenizer.json`, `tokenizer_config.json`, `special_tokens_map.json`, `model.safetensors`, and `1_Pooling/config.json` together in that folder.
 
-Open **LocalMind → Settings → Choose Model Folder** and select the folder. LocalMind verifies every file’s SHA-256, copies the verified files into its sandbox, and builds the semantic index. Use the mode picker in Search or Ask to select Keyword, Semantic, or Hybrid. The app loads models from disk and has no network entitlement.
+Open **Local Mind → Settings → Choose Model Folder** and select the folder. Local Mind verifies every file’s SHA-256, copies the verified files into its sandbox, and builds the semantic index. Use the mode picker in Search or Ask to select Keyword, Semantic, or Hybrid. The app loads models from disk and has no network entitlement.
 
 The [evaluation](Evaluation/README.md) compares all three retrieval modes and reports measured results on the held-out synthetic library.
