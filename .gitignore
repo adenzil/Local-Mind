@@ -1,0 +1,35 @@
+# macOS and Xcode user state
+.DS_Store
+xcuserdata/
+*.xcuserstate
+
+# Xcode and SwiftPM build output
+DerivedData/
+build/
+.build/
+.swiftpm/
+*.xcresult/
+*.xcarchive/
+*.dSYM/
+
+# Local documents, databases, and model assets
+/LocalData/
+/Models/
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.safetensors
+*.gguf
+*.mlmodelc/
+
+# Local secrets and signing material
+.env
+.env.*
+!.env.example
+*.p12
+*.cer
+*.mobileprovision
+*.provisionprofile

@@ -1,0 +1,5 @@
+North Harbour field notes
+Synthetic LocalMind fixture LM-FIXTURE-001
+
+The reference sensor recorded 12.4 °C at the north pier.
+Die nächste Messung ist am Dienstag.

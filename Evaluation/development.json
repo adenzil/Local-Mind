@@ -1,0 +1,167 @@
+{
+  "split": "development",
+  "documents": [
+    {
+      "id": "temperature",
+      "text": "Cal-1001. A submerged thermometer tracks how warm the ocean is near the harbour."
+    },
+    {
+      "id": "printing",
+      "text": "Ops-2002. The office printer requires a fresh toner cartridge before producing invoices."
+    },
+    {
+      "id": "beacon",
+      "text": "Nav-3003. The lighthouse emits two flashes every ten seconds to guide vessels after dusk."
+    },
+    {
+      "id": "refund",
+      "text": "Fin-4004. Refunds are issued to the original payment method within five business days."
+    },
+    {
+      "id": "archive",
+      "text": "Arc-5005. The records archive uses refrigerated storage to preserve photographic negatives."
+    },
+    {
+      "id": "battery",
+      "text": "Eng-6006. Lithium battery packs must be kept away from heat and never left charging unattended."
+    },
+    {
+      "id": "transit",
+      "text": "Rail-7007. The last northbound train departs Platform Four at twenty-three forty every weekday."
+    },
+    {
+      "id": "soil",
+      "text": "Bio-8008. The gardeners add compost to enrich depleted soil before planting vegetables."
+    },
+    {
+      "id": "access",
+      "text": "Sec-9009. Visitors collect a temporary badge at reception and return it before leaving the building."
+    },
+    {
+      "id": "rain",
+      "text": "Wea-1010. The weather station logs rainfall in a sealed gauge each morning."
+    }
+  ],
+  "questions": [
+    {
+      "id": "temperature-identifier",
+      "query": "Cal-1001",
+      "document": "temperature",
+      "kind": "exact"
+    },
+    {
+      "id": "temperature-paraphrase",
+      "query": "Wie misst man die Wassertemperatur?",
+      "document": "temperature",
+      "kind": "paraphrase"
+    },
+    {
+      "id": "printing-identifier",
+      "query": "Ops-2002",
+      "document": "printing",
+      "kind": "exact"
+    },
+    {
+      "id": "printing-paraphrase",
+      "query": "What supply do we need to replace when paper output gets faint?",
+      "document": "printing",
+      "kind": "paraphrase"
+    },
+    {
+      "id": "beacon-identifier",
+      "query": "Nav-3003",
+      "document": "beacon",
+      "kind": "exact"
+    },
+    {
+      "id": "beacon-paraphrase",
+      "query": "Welches Licht hilft Schiffen nachts bei der Orientierung?",
+      "document": "beacon",
+      "kind": "paraphrase"
+    },
+    {
+      "id": "refund-identifier",
+      "query": "Fin-4004",
+      "document": "refund",
+      "kind": "exact"
+    },
+    {
+      "id": "refund-paraphrase",
+      "query": "Wie lange dauert es, bis ich mein Geld zurückbekomme?",
+      "document": "refund",
+      "kind": "paraphrase"
+    },
+    {
+      "id": "archive-identifier",
+      "query": "Arc-5005",
+      "document": "archive",
+      "kind": "exact"
+    },
+    {
+      "id": "archive-paraphrase",
+      "query": "Where do we keep old film strips safe from heat?",
+      "document": "archive",
+      "kind": "paraphrase"
+    },
+    {
+      "id": "battery-identifier",
+      "query": "Eng-6006",
+      "document": "battery",
+      "kind": "exact"
+    },
+    {
+      "id": "battery-paraphrase",
+      "query": "What could make recharging a portable power supply unsafe?",
+      "document": "battery",
+      "kind": "paraphrase"
+    },
+    {
+      "id": "transit-identifier",
+      "query": "Rail-7007",
+      "document": "transit",
+      "kind": "exact"
+    },
+    {
+      "id": "transit-paraphrase",
+      "query": "Wann fährt abends die letzte Bahn Richtung Norden?",
+      "document": "transit",
+      "kind": "paraphrase"
+    },
+    {
+      "id": "soil-identifier",
+      "query": "Bio-8008",
+      "document": "soil",
+      "kind": "exact"
+    },
+    {
+      "id": "soil-paraphrase",
+      "query": "What restores nutrients to the ground for growing crops?",
+      "document": "soil",
+      "kind": "paraphrase"
+    },
+    {
+      "id": "access-identifier",
+      "query": "Sec-9009",
+      "document": "access",
+      "kind": "exact"
+    },
+    {
+      "id": "access-paraphrase",
+      "query": "Wo bekomme ich als Gast einen Ausweis für den Zutritt?",
+      "document": "access",
+      "kind": "paraphrase"
+    },
+    {
+      "id": "rain-identifier",
+      "query": "Wea-1010",
+      "document": "rain",
+      "kind": "exact"
+    },
+    {
+      "id": "rain-paraphrase",
+      "query": "Which instrument records how much precipitation fell?",
+      "document": "rain",
+      "kind": "paraphrase"
+    }
+  ]
+}

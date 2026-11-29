@@ -1,0 +1,16 @@
+{
+  "documents": 100,
+  "embeddingMilliseconds": 10460.652542,
+  "extractionMilliseconds": 713.097666,
+  "libraryBytes": 6342335,
+  "maximumResidentBytes": 1564852224,
+  "modelBytes": 487725595,
+  "modelFingerprint": "intfloat/multilingual-e5-small@0a68dcd3dad5b4962a78daa930087728292b241d/xlm-roberta-query-passage-masked-mean-l2-v1",
+  "modelSetupMilliseconds": 4305.915834,
+  "pdfPages": 1000,
+  "peakFootprintBytes": 1938261984,
+  "questions": 25,
+  "runSeconds": 24.57,
+  "split": "held-out",
+  "swaps": 0
+}

@@ -1,0 +1,136 @@
+[
+  {
+    "answerable": true,
+    "citations": 1,
+    "citedGoldPage": true,
+    "elapsedMilliseconds": 5747.870041,
+    "firstDraftMilliseconds": 4134.225583,
+    "queryID": "notice-paraphrase",
+    "status": "answered",
+    "text": "According to [S1], either party can terminate with 45 calendar days of written notice before renewal."
+  },
+  {
+    "answerable": true,
+    "citations": 0,
+    "citedGoldPage": false,
+    "elapsedMilliseconds": 5583.274625,
+    "firstDraftMilliseconds": 1711.422083,
+    "queryID": "fee-paraphrase-de",
+    "status": "unverified"
+  },
+  {
+    "answerable": true,
+    "citations": 0,
+    "citedGoldPage": false,
+    "elapsedMilliseconds": 5785.456208,
+    "firstDraftMilliseconds": 1790.3721249999999,
+    "queryID": "power-paraphrase",
+    "status": "unverified"
+  },
+  {
+    "answerable": true,
+    "citations": 1,
+    "citedGoldPage": true,
+    "elapsedMilliseconds": 3431.698084,
+    "firstDraftMilliseconds": 1614.762292,
+    "queryID": "survey-paraphrase",
+    "status": "answered",
+    "text": "The reed warblers have a wingspan of 31 centimeters, as measured by Survey MDS-2947 [S1]."
+  },
+  {
+    "answerable": true,
+    "citations": 1,
+    "citedGoldPage": true,
+    "elapsedMilliseconds": 3039.528875,
+    "firstDraftMilliseconds": 1700.675917,
+    "queryID": "berth-paraphrase",
+    "status": "answered",
+    "text": "Boats should tie up at the southern jetty during channel excavation [S1]."
+  },
+  {
+    "answerable": true,
+    "citations": 1,
+    "citedGoldPage": true,
+    "elapsedMilliseconds": 3625.531959,
+    "firstDraftMilliseconds": 1547.4638340000001,
+    "queryID": "contract-paraphrase",
+    "status": "answered",
+    "text": "Bei Zustimmung beider Parteien darf die Laufzeit des Vertrags ausgedehnt werden, solange dies schriftlich festgelegt ist. [S1] beschreibt eine Verlängerung um sechs Monate."
+  },
+  {
+    "answerable": true,
+    "citations": 0,
+    "citedGoldPage": false,
+    "elapsedMilliseconds": 6577.368208,
+    "firstDraftMilliseconds": 1592.660042,
+    "queryID": "refund-paraphrase-en",
+    "status": "unverified"
+  },
+  {
+    "answerable": true,
+    "citations": 1,
+    "citedGoldPage": true,
+    "elapsedMilliseconds": 2847.3927089999997,
+    "firstDraftMilliseconds": 1519.874292,
+    "queryID": "bearing-paraphrase",
+    "status": "answered",
+    "text": "Rotating supports need replacement after 1200 hours of pump operation. [S2]"
+  },
+  {
+    "answerable": true,
+    "citations": 1,
+    "citedGoldPage": true,
+    "elapsedMilliseconds": 2834.976667,
+    "firstDraftMilliseconds": 1467.59875,
+    "queryID": "fieldwork-paraphrase",
+    "status": "answered",
+    "text": "Die Vergleichsgruppe erhielt jeden Morgen zehn Milliliter destilliertes Wasser. [S1]"
+  },
+  {
+    "answerable": true,
+    "citations": 1,
+    "citedGoldPage": true,
+    "elapsedMilliseconds": 3093.084958,
+    "firstDraftMilliseconds": 1691.2907500000001,
+    "queryID": "photo-paraphrase",
+    "status": "answered",
+    "text": "The master images are stored in the third drawer of the fireproof cabinet. [S1]"
+  },
+  {
+    "answerable": false,
+    "citations": 0,
+    "citedGoldPage": false,
+    "elapsedMilliseconds": 2353.336542,
+    "firstDraftMilliseconds": 1747.937708,
+    "queryID": "unknown-research",
+    "status": "insufficientEvidence"
+  },
+  {
+    "answerable": false,
+    "citations": 0,
+    "citedGoldPage": false,
+    "elapsedMilliseconds": 2479.818416,
+    "firstDraftMilliseconds": 1876.386958,
+    "queryID": "unknown-receipt",
+    "status": "insufficientEvidence"
+  },
+  {
+    "answerable": false,
+    "citations": 0,
+    "citedGoldPage": false,
+    "elapsedMilliseconds": 1932.256417,
+    "firstDraftMilliseconds": 1774.746959,
+    "queryID": "unknown-harbor",
+    "status": "insufficientEvidence"
+  },
+  {
+    "answerable": false,
+    "citations": 1,
+    "citedGoldPage": false,
+    "elapsedMilliseconds": 3640.326583,
+    "firstDraftMilliseconds": 1637.2565,
+    "queryID": "unknown-law",
+    "status": "answered",
+    "text": "The jurisdiction named for the dredging dispute is the United States. [S1] Harbor record HBR-7304 directs incoming crews to berth at the southern jetty while dredging continues."
+  }
+]
